@@ -1,0 +1,129 @@
+/* SIMPLE TABBED CONTENT MANAGER STYLES */
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+/* The bar that holds all tabs */
+.header {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 10px;
+  border-bottom: 2px solid #e0e0e0;
+  padding-bottom: 10px;
+}
+
+.tab-bar {
+  display: flex;
+  gap: 8px;
+  flex: 1;
+  overflow-x: auto;
+}
+
+/* Individual tab button */
+.tab-btn {
+  padding: 10px 12px;
+  background: #f0f0f0;
+  border: 2px solid #ccc;
+  border-radius: 5px 5px 0 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+  transition: all 0.2s;
+}
+
+.tab-btn:hover {
+  background: #e0e0e0;
+}
+
+/* When a tab is active/selected */
+.tab-btn.active {
+  background: #2196F3;
+  color: white;
+  border-color: #2196F3;
+}
+
+.tab-name {
+  font-weight: 500;
+}
+
+/* Rename and delete buttons inside tabs */
+.rename-btn,
+.delete-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  font-size: 14px;
+  opacity: 0.7;
+  transition: opacity 0.2s;
+}
+
+.rename-btn:hover,
+.delete-btn:hover {
+  opacity: 1;
+}
+
+/* Add Tab button */
+.add-tab-btn {
+  padding: 10px 14px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  white-space: nowrap;
+  transition: background 0.2s;
+}
+
+.add-tab-btn:hover {
+  background: #45a049;
+}
+
+/* Tab counter */
+.tab-count {
+  font-size: 13px;
+  color: #666;
+  margin-left: 10px;
+}
+
+/* Area where tab content is displayed */
+.content-area {
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  padding: 20px;
+  min-height: 300px;
+  background: white;
+  line-height: 1.6;
+}
+
+.content-area.empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #999;
+}
+

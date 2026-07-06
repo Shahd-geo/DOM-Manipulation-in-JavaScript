@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Notes</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>My Notes</h1>
+
+      <div class="form-section">
+        <input id="titleInput" type="text" placeholder="Note title" />
+        <textarea id="contentInput" placeholder="Write your note here..."></textarea>
+        <button id="addBtn" type="button">Add Note</button>
+      </div>
+
+      <div class="search-box">
+        <input id="searchInput" type="text" placeholder="Search notes…" />
+      </div>
+
+      <div id="counterDisplay" class="counter">Total notes: 0</div>
+      <div id="notesContainer"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
